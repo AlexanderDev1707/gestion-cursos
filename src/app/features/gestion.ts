@@ -84,6 +84,13 @@ export class Gestion {
     this.alumnos.set(this.data.alumnos());
   }
 
+  /** Maneja el cambio en el input de búsqueda. */
+  onBusquedaInput(event: Event): void {
+    const target = event.target as HTMLInputElement;
+    this.busqueda.set(target ? target.value : '');
+    this.recargarTodo();
+  }
+
   /** Cambia de pestaña limpiando búsqueda y errores. */
   cambiarTab(id: TabId): void {
     this.tab.set(id);

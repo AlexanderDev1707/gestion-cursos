@@ -62,7 +62,7 @@
             <input
               type="text"
               placeholder="Buscar alumno o c&oacute;digo..."
-              (input)="busqueda.set($event.target.value); recargarTodo()"
+              (input)="onBusquedaInput($event)"
               class="w-64 rounded border border-slate-300 px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
             />
             <button
